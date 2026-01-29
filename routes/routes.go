@@ -54,6 +54,7 @@ func Router(db *sqlx.DB) http.Handler {
 		r.Get("/", homeGET)
 		r.Get("/{hole}", holeGET)
 		r.Get("/about", aboutGET)
+		r.Get("/shooting-game", shootingGameGET)
 		r.Get("/feeds", feedsGET)
 		r.Get("/ideas", ideasGET)
 		r.Get("/rankings/cheevos/{cheevo}", rankingsCheevosGET)
